@@ -1,0 +1,12 @@
+{
+  "features": [
+    "temperatura_c",
+    "humedad_pct",
+    "sensor_id_sensor01",
+    "sensor_id_sensor02",
+    "sensor_id_sensor03"
+  ],
+  "version": "1.0",
+  "modelo": "RandomForestClassifier",
+  "target": "anomalia"
+}
